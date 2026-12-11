@@ -43,12 +43,12 @@ Good to know
 
 Questions, bugs, suggestions
 ----------------------------
-Contact: [YOUR NAME / EMAIL]
+Contact: [Tom D'Arcy]
 
 
 Version history
 ---------------
-v1.0   [DATE]   First release for the department.
+v1.0   [11-Dec-2026]   First release for the department.
 
 
 Third-party software
